@@ -1,0 +1,3 @@
+The quick brown cat jumps over the lazy dog.
+This line is an and should be removed.
+Another cat is sleeping in the sun.

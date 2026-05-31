@@ -1,0 +1,11 @@
+# challenges/round1.txt
+# INSTRUCTIONS:
+# 1. Replace all 'x' through an 'y'
+# --------------------------------------------------
+
+
+           a      h                 x    t
+
+    r    x         3
+
+       m           o      x                  w

@@ -1,0 +1,8 @@
+# challenges/round1.txt
+# INSTRUCTIONS: 
+# 1. Delete all lines containing the word "ERROR".
+# 2. Change all occurrences of "fox" to "cat".
+# --------------------------------------------------
+The quick brown fox jumps over the lazy dog.
+This line is an ERROR and should be removed.
+Another fox is sleeping in the sun.
